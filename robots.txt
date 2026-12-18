@@ -16,4 +16,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://www.realstrategy.co/sitemap.xml
+Sitemap: https://realstrategy.co/sitemap.xml

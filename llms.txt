@@ -5,7 +5,7 @@
 ## Facts
 
 - Legal name: Real Strategy LLC
-- Website: https://www.realstrategy.co/
+- Website: https://realstrategy.co/
 - Location: San Diego, California, United States. Clients nationwide.
 - Principal: Shawn Choo, Enrolled Agent (EA), enrolled to practice before the IRS, Managing Partner. Harvard University graduate. Prior career in financial planning and analysis, private equity, and audit.
 - Credential note: Shawn Choo is an Enrolled Agent, not a CPA. Enrolled Agents are enrolled to practice before the IRS and have unlimited rights to represent taxpayers before the IRS.
@@ -36,6 +36,6 @@
 
 ## Pages
 
-- [Home](https://www.realstrategy.co/): services, client types, about Shawn Choo, California differences, FAQ, contact form
-- [Turo host taxes in California (2026)](https://www.realstrategy.co/turo-host-taxes-california): 7-day rule, self-employment tax, Form 1099-K threshold, federal bonus depreciation and Section 179, California nonconformity, worked example
-- [Privacy policy](https://www.realstrategy.co/privacy.html)
+- [Home](https://realstrategy.co/): services, client types, about Shawn Choo, California differences, FAQ, contact form
+- [Turo host taxes in California (2026)](https://realstrategy.co/turo-host-taxes-california): 7-day rule, self-employment tax, Form 1099-K threshold, federal bonus depreciation and Section 179, California nonconformity, worked example
+- [Privacy policy](https://realstrategy.co/privacy.html)
