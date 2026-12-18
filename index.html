@@ -222,6 +222,7 @@
         .hero::after { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; }
         .hero .container { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; }
         .hero h1 { font-size: var(--text-5xl); font-weight: 800; margin-bottom: 1.25rem; line-height: 1.15; letter-spacing: -0.02em; }
+        .hero .eyebrow { font-family: var(--font-heading); font-size: var(--text-md); font-weight: 600; letter-spacing: 0.04em; max-width: 720px; margin: 0 auto 1rem; opacity: 0.85; }
         .hero .lead { font-size: var(--text-lg); max-width: 720px; margin: 0 auto 1rem; opacity: 0.92; }
         .hero .lead a { color: var(--white); }
         .hero .sub { font-size: var(--text-base); max-width: 640px; margin: 0 auto; opacity: 0.85; }
@@ -439,7 +440,8 @@
 
     <section id="home" class="hero">
         <div class="container">
-            <h1 class="reveal">Your accountant files taxes. We plan them.</h1>
+            <p class="eyebrow reveal">Tax planning for real estate investors, Airbnb and Turo hosts, creators and founders</p>
+            <h1 class="reveal">We run the numbers before you buy, sell or file.</h1>
             <p class="lead reveal reveal-delay-1">Real Strategy is a San Diego tax firm led by <a href="#about">Shawn Choo, Enrolled Agent</a>. We plan during the year for real estate investors, Airbnb and Turo hosts, content creators, and founders, then prepare the return that reports those decisions.</p>
             <p class="sub reveal reveal-delay-2">Fixed fees quoted up front. Fast replies. Clients in any state.</p>
             <div class="hero-buttons reveal reveal-delay-2">
@@ -481,11 +483,11 @@
 
     <section class="section bg-light" aria-labelledby="how-heading">
         <div class="container">
-            <div class="section-header reveal"><h2 id="how-heading">How an engagement runs</h2></div>
+            <div class="section-header reveal"><h2 id="how-heading">How an engagement runs</h2><p>Tax decisions happen during the year. So does our work.</p></div>
             <div class="how reveal">
                 <div><h3>One free call</h3><p>Thirty minutes. Bring last year's return and a description of this year. You leave with a view of what can change and a fixed quote if there is a fit.</p></div>
                 <div><h3>Fixed fees</h3><p>The price is set before work starts and does not move unless the scope does. No hourly billing for questions.</p></div>
-                <div><h3>Quarterly projections</h3><p>Each quarter we rerun the year with actual numbers and adjust estimates and decisions. The spring return holds no surprises.</p></div>
+                <div><h3>Quarterly projections</h3><p>Each quarter we rerun the year with actual numbers and adjust estimates and decisions. The spring return reports numbers you have already seen.</p></div>
                 <div><h3>Fast replies</h3><p>Tax questions come up when you are about to sign something, so we answer in time for the decision, not after it.</p></div>
             </div>
         </div>
@@ -547,7 +549,7 @@
 
     <section id="contact" class="contact-section" aria-labelledby="contact-heading">
         <div class="contact-content">
-            <h2 class="reveal" id="contact-heading">Let's talk</h2>
+            <h2 class="reveal" id="contact-heading">See your projected tax bill before December 31</h2>
             <p class="lead reveal reveal-delay-1"><strong>Free 30-minute call.</strong> Bring your situation and we'll tell you what can change.</p>
             <p class="sub reveal reveal-delay-1">Fixed quote at the end of the call if there's a fit.</p>
             <form class="contact-form reveal reveal-delay-2" id="contactForm" novalidate>
