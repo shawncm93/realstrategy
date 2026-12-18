@@ -75,7 +75,7 @@
   :root { --navy:#2E3192; --blue:#0071BC; --teal:#00A99D; --ink:#1d2433; --muted:#5b6475; --line:#e3e6ee; --bg:#f7f8fb; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:'Inter', sans-serif; color:var(--ink); background:#fff; line-height:1.65; font-size:18px; }
-  header.site { border-bottom:1px solid var(--line); padding:14px 20px; font-family:'Poppins', sans-serif; display:flex; justify-content:space-between; gap:12px; }
+  header.site { border-bottom:1px solid var(--line); padding:12px 20px; font-family:'Poppins', sans-serif; display:flex; justify-content:space-between; align-items:center; gap:12px; }
   header.site a { color:var(--navy); text-decoration:none; font-weight:700; }
   main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
   nav.crumbs { font-family:'Poppins', sans-serif; font-size:14px; color:var(--muted); }
@@ -89,18 +89,30 @@
   table { width:100%; border-collapse:collapse; font-family:'Inter', sans-serif; font-size:16px; margin:16px 0; }
   th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top; }
   th { background:var(--bg); color:var(--navy); font-family:'Poppins', sans-serif; }
-  a { color:var(--blue); }
+  a { color:var(--blue); text-underline-offset:2px; transition:color .15s ease; }
+  :focus-visible { outline:3px solid var(--teal); outline-offset:2px; border-radius:3px; }
+  .btn { display:inline-block; padding:10px 18px; border-radius:6px; font-family:'Poppins', sans-serif; font-weight:600; font-size:15px; text-decoration:none; transition:background-color .15s ease, transform .14s cubic-bezier(0.23, 1, 0.32, 1); }
+  .btn:active { transform:scale(0.97); }
+  header.site .btn { background:var(--navy); color:#fff; }
+  .cta .btn { background:#fff; color:var(--navy); }
+  .cta .btn:focus-visible { outline-color:#fff; }
+  @media (hover:hover) {
+    article a:hover, .sources a:hover, nav.crumbs a:hover, footer.site a:hover { color:var(--navy); }
+    header.site .btn:hover { background:#252877; }
+    .cta .btn:hover { background:#e9ebf7; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration:0.01ms !important; } }
   .author { border:1px solid var(--line); padding:18px; margin-top:40px; font-size:15px; }
   .author strong { color:var(--navy); font-family:'Poppins', sans-serif; }
   .cta { background:var(--navy); color:#fff; padding:22px; margin-top:32px; }
-  .cta a { color:#fff; font-weight:700; }
   .sources { font-size:15px; }
   .note { font-size:15px; color:var(--muted); }
+  footer.site a { color:var(--blue); }
   footer.site { border-top:1px solid var(--line); padding:20px; text-align:center; font-size:14px; color:var(--muted); }
 </style>
 </head>
 <body>
-<header class="site"><a href="/">Real Strategy</a><a href="/#contact">Book a free call</a></header>
+<header class="site"><a href="/">Real Strategy</a><a href="/#contact" class="btn">Book a free call</a></header>
 
 <main>
 <nav class="crumbs"><a href="/">Home</a> / Turo host taxes in California</nav>
@@ -185,7 +197,7 @@
 
 <section class="cta">
   <p>Planning to add a car to your Turo fleet? We'll run the federal and California numbers before you buy.</p>
-  <p><a href="/#contact">Book a free call</a></p>
+  <p><a href="/#contact" class="btn">Book a free call</a></p>
 </section>
 
 <section class="sources">
